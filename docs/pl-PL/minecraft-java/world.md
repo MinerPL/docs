@@ -1,11 +1,11 @@
 # Świat serwerowy {#świat-serwerowy}
 ## Spis treści {#spis-treści}
-- [Świat serwerowy {#świat-serwerowy}](#świat-serwerowy-świat-serwerowy)
-  - [Spis treści {#spis-treści}](#spis-treści-spis-treści)
-  - [Tworzenie nowego świata {#tworzenie-nowego-świata}](#tworzenie-nowego-świata-tworzenie-nowego-świata)
-- [Wgrywanie własnej mapy {#wgrywanie-własnej-mapy}](#wgrywanie-własnej-mapy-wgrywanie-własnej-mapy)
-  - [Ustawienie własnego seedu {#ustawienie-własnego-seedu}](#ustawienie-własnego-seedu-ustawienie-własnego-seedu)
-  - [Przenoszenie świata z serwera na singleplayer {#przenoszenie-świata-z-serwera-na-singleplayer}](#przenoszenie-świata-z-serwera-na-singleplayer-przenoszenie-świata-z-serwera-na-singleplayer)
+- [Świat serwerowy](#świat-serwerowy)
+  - [Spis treści](#spis-treści)
+  - [Tworzenie nowego świata](#tworzenie-nowego-świata)
+- [Wgrywanie własnej mapy](#wgrywanie-własnej-mapy)
+  - [Ustawienie własnego seedu](#ustawienie-własnego-seedu)
+  - [Przenoszenie świata z serwera na singleplayer](#przenoszenie-świata-z-serwera-na-singleplayer)
 
 ## Tworzenie nowego świata {#tworzenie-nowego-świata}
 Aby utworzyć nową mapę należy:

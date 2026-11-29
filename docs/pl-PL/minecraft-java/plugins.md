@@ -20,6 +20,6 @@ Niestety, biblioteka pluginów Sponge'a jest zdecydowanie uboższa, niż ta Bukk
 
 ## Instalacja
 
-Do zarządzania plikami można wykorzystać zakładkę **Pliki** w panelu Craftserve lub protokół **[FTP](/docs/pl-PL/panel/ftp.md)** i obsługującego go klienta, np. WinSCP.
+Do zarządzania plikami można wykorzystać zakładkę **Pliki** w panelu Craftserve lub protokół **[FTP](../panel/ftp.md)** i obsługującego go klienta, np. WinSCP.
 
 
